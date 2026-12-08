@@ -631,7 +631,7 @@ function completeReport(){
       $('complete').innerHTML=evo+h('Forças, fraquezas, oportunidades e riscos')+swot+h('Projeção de evolução')+proj+'<p class="fine">Simulação simples: supõe +1 ponto por fase na área em foco. É uma trajetória possível para reflexão, não uma previsão.</p>'+h('Recomendações')+ul(recs);
     }
     // Cole aqui o endereço HTTPS do serviço que recebe os contatos. Vazio = modo de teste (nada é enviado).
-    const FORM_ENDPOINT = ""; // Cole aqui a URL /exec do Apps Script
+    const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbzVwuHBCVGsp0Vvx15O4_-u59cONnMYTPPYDKaAOpRbXMfYDY93kFRx0kNsMK9iaJBs/exec";
     const FORM_TOKEN = "-RLBFmlYYCbmu5HUnfCTjhFio1aNy_2i";
     let lastReport=null;
     function unlockReport(){setupCommunity();$('captureCard').classList.add('hidden');$('lockedReport').classList.remove('hidden');$('lockedReport').previousElementSibling&&window.scrollBy({top:0});document.querySelector('#lockedReport .report-card').scrollIntoView({behavior:'smooth',block:'start'});}
